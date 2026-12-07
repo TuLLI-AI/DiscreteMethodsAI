@@ -37,7 +37,7 @@ Slides and schedule
 
 [**lecture 5**](https://github.com/TuLLI-AI/DiscreteMethodsAI/blob/main/slides/lecture5.pdf): high-level programming techniques for [**direct preference alignment**](https://arxiv.org/abs/2305.18290) and [**LLM alignment**](https://www.jair.org/index.php/jair/article/view/17541), [**formal characterizations**](https://arxiv.org/abs/2412.17696) of *known* loss functions. 
 
-[**lecture 6**]: [**declarative and probabilistic approaches**](https://www.khoury.northeastern.edu/home/lieber/courses/csg260/f06/materials/papers/bayes/AAAI02-102.pdf) to test-time inference, [**LLM self-correction**](https://arxiv.org/abs/2211.11875), [**consistency**](https://arxiv.org/pdf/2409.13724), distilling LLMs to tractable models, [**logic programming**](https://arxiv.org/abs/1805.10872).
+[**lecture 6**](https://github.com/TuLLI-AI/DiscreteMethodsAI/blob/main/slides/lecture6.pdf): [**declarative and probabilistic approaches**](https://www.khoury.northeastern.edu/home/lieber/courses/csg260/f06/materials/papers/bayes/AAAI02-102.pdf) to test-time inference, [**LLM self-correction**](https://arxiv.org/abs/2211.11875), [**consistency**](https://arxiv.org/pdf/2409.13724), distilling LLMs to tractable models. 
 
 **lecture 7**: discrete probabilistic programming for prompting [**discrete probabilistic programming languages (PPL)**](https://arxiv.org/abs/1904.02079), [**Chain-of-thought prompting**](https://arxiv.org/abs/2201.11903) [**PPLs for CoT**](https://starai.cs.ucla.edu/papers/RichardsonTPM26.pdf) 
 
